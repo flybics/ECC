@@ -409,6 +409,7 @@
     "skills/docs-governance/",
     "skills/ecc-guide/",
     "skills/ecc-recipes/",
+    "skills/ecc-router/",
     "skills/flox-environments/",
     "skills/flutter-dart-code-review/",
     "skills/frontend-a11y/",
